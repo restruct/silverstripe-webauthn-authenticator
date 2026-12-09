@@ -18,11 +18,11 @@ This is a fork of [silverstripe/silverstripe-webauthn-authenticator](https://git
 | 6 | `6.0-restruct` | `6.0.1-p1` (upstream 6.0.1) | ^8.3 |
 | 5 | `5.3-restruct` | `5.3.3-p1` (upstream 5.3.3) | ^8.2 |
 
-1. Add this repository to the project's `composer.json`, ahead of any other entry that could provide the package, and exclude the package from Packagist:
+1. Add this repository to the project's `composer.json`, ahead of any other entry that could provide the package, and exclude the package from Packagist. `"no-api": true` reads the fork through git rather than the GitHub API, which runs into the hourly limit in CI:
 
    ```json
    "repositories": [
-       {"type": "vcs", "url": "https://github.com/restruct/silverstripe-webauthn-authenticator", "only": ["silverstripe/webauthn-authenticator"]},
+       {"type": "vcs", "url": "https://github.com/restruct/silverstripe-webauthn-authenticator", "only": ["silverstripe/webauthn-authenticator"], "no-api": true},
        {"type": "composer", "url": "https://repo.packagist.org", "exclude": ["silverstripe/webauthn-authenticator"]},
        {"packagist.org": false}
    ]
