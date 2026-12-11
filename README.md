@@ -7,7 +7,7 @@ This is a fork of [silverstripe/silverstripe-webauthn-authenticator](https://git
 > **What to expect from this fork**
 >
 > - **One change only: webauthn-lib 5.** No features, no general bug fixes. Requests for those will normally be declined.
-> - **Meant to be temporary.** The change is offered upstream ([#228](https://github.com/silverstripe/silverstripe-webauthn-authenticator/issues/228)). Once upstream supports webauthn-lib 5, switch back and this fork will stop being updated.
+> - **Meant to be temporary.** Upstream merged the change for CMS 6 ([#229](https://github.com/silverstripe/silverstripe-webauthn-authenticator/pull/229), branch `6`), not yet in a release; its CMS 5 line still requires webauthn-lib 4. Once an upstream release for your CMS version supports webauthn-lib 5, switch back: this fork stops being updated for that version.
 > - **It may be discontinued at any time.** It exists mainly to keep our own projects secure. Anyone is welcome to use it as is, under the same license and with no warranty.
 > - **Not affiliated with or endorsed by Silverstripe.** Any mistake in the port is ours, not upstream's.
 
